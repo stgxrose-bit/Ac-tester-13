@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">AC Probe</string>
+    <string name="status_ac_present">AC PRESENT</string>
+    <string name="status_no_ac">NO AC DETECTED</string>
+    <string name="status_standby">PROBE STANDBY</string>
+    <string name="status_calibrating">CALIBRATING BASELINE</string>
+    <string name="status_permission_needed">MICROPHONE REQUIRED</string>
+    <string name="permission_rationale_title">Raw Microphone Access</string>
+    <string name="permission_rationale_body">AC Probe analyzes uncompressed low-frequency microphone signals via real-time FFT to detect 50 Hz mains hum and harmonics without voice filtering. All audio is processed locally on-device and never recorded or uploaded.</string>
+    <string name="action_enable_mic">Enable Microphone</string>
+    <string name="action_open_settings">Open App Settings</string>
+    <string name="action_start_probe">Start Probe</string>
+    <string name="action_stop_probe">Pause Probe</string>
+    <string name="action_calibrate">Calibrate Floor</string>
+    <string name="action_reset_baseline">Auto Floor</string>
+    <string name="label_peak_frequency">DOMINANT PEAK</string>
+    <string name="label_signal_level">SIGNAL LEVEL</string>
+    <string name="label_noise_floor">NOISE FLOOR</string>
+    <string name="label_snr">MAINS SNR</string>
+    <string name="label_graph_freq_time">FREQUENCY OVER TIME</string>
+    <string name="label_graph_spectrum">FFT SPECTRUM</string>
+    <string name="label_harmonics">HUM HARMONICS</string>
+    <string name="label_snr_threshold">SNR Threshold</string>
+    <string name="label_mains_target">Target Mains</string>
+    <string name="wired_mic_active">3.5mm Wired Mic Active</string>
+    <string name="wired_mic_missing">3.5mm Earphone Mic Not Connected</string>
+    <string name="wired_mic_hint">Plug a wired 3.5mm earphone with mic into the jack to probe via the external mic lead.</string>
+    <string name="input_prefer_wired">3.5mm Jack</string>
+    <string name="input_builtin">Built-in Mic</string>
+</resources>

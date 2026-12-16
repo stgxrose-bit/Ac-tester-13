@@ -1,0 +1,6 @@
+{
+  "name": "AC Probe",
+  "description": "Non-contact AC mains line tester using raw microphone audio and real-time FFT harmonic analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
